@@ -1,0 +1,57 @@
+items:
+  - name: blog-outline-expander
+    kind: skill
+    description: "Expand a blog outline into a complete draft in the same Markdown file."
+    path: skills/blog-outline-expander
+    targets: [codex, claude-code, gemini-cli, windsurf]
+    license: Apache-2.0
+    status: ready
+    source: local-codex-owned
+  - name: conventional-commit
+    kind: skill
+    description: "Draft, validate, and create Conventional Commits from local git changes."
+    path: skills/conventional-commit
+    targets: [codex, claude-code, gemini-cli, windsurf]
+    license: Apache-2.0
+    status: ready
+    source: local-codex-owned
+  - name: dependency-updater
+    kind: skill
+    description: "Update dependencies one at a time, with tests passing before each separate commit."
+    path: skills/dependency-updater
+    targets: [codex, claude-code, gemini-cli, windsurf]
+    license: Apache-2.0
+    status: ready
+    source: local-codex-owned
+  - name: obsidian-permanent-note
+    kind: skill
+    description: "Create or update atomic Obsidian permanent notes with links and templates."
+    path: skills/obsidian-permanent-note
+    targets: [codex, claude-code, gemini-cli, windsurf]
+    license: Apache-2.0
+    status: ready
+    source: local-codex-owned
+  - name: review-changes
+    kind: prompt
+    description: "Review uncommitted code changes and return prioritized risks and follow-up checks."
+    path: prompts/review-changes.md
+    targets: [continue]
+    license: Apache-2.0
+    status: ready
+    source: agent-toolbox
+  - name: repo-hygiene
+    kind: rule
+    description: "General agent behavior for scoped edits, test evidence, and repository hygiene."
+    path: rules/repo-hygiene.md
+    targets: [cursor, copilot, agents-md]
+    license: Apache-2.0
+    status: ready
+    source: agent-toolbox
+  - name: secret-scan-pre-tool
+    kind: hook
+    description: "Example pre-tool hook template for blocking likely pasted secrets before shell commands."
+    path: hooks/secret-scan-pre-tool.example.json
+    targets: [codex, claude-code]
+    license: Apache-2.0
+    status: template
+    source: agent-toolbox

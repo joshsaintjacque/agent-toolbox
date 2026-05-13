@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blog Outline Expander"
+  short_description: "Expand a blog outline into a full draft"
+  default_prompt: "Use $blog-outline-expander to expand a blog outline into a full draft and write it under the outline in the same file."

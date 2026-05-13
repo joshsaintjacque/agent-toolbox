@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dependency Updater"
+  short_description: "One dependency bump per passing-test commit."
+  default_prompt: "Use $dependency-updater to update this project's dependencies one at a time, checking patch updates first, then minor, then major. Run the full test suite after each dependency update and create a separate Conventional Commit only after tests pass."

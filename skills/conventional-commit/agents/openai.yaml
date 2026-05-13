@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conventional Commit"
+  short_description: "Conventional commits workflow"
+  default_prompt: "Use $conventional-commit to stage and commit my current changes with a Conventional Commits message."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Permanent Note"
+  short_description: "Create/update permanent notes"
+  default_prompt: "Use $obsidian-permanent-note to create or update a permanent Obsidian note about a topic."
